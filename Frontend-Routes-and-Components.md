@@ -1,10 +1,10 @@
 **Main Component**
 
 * Root
-   *   App
-   *     NavigationBar
-   *     Main Components
-   *     Footer
+  * App
+  * NavigationBar
+  * Main Components
+  * Footer
 
 **Splash Pg/User Authentication Organization**
   */
