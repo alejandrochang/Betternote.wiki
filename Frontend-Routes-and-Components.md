@@ -1,6 +1,6 @@
 **Main Component**
 
-* *Root
+* Root
 *   App
 *     NavigationBar
 *     Main Components
