@@ -84,3 +84,5 @@ column name     | data type | details
 * reminders, search, auto-save
 * actions button?
 * Do I also need anything for those extra function buttons?
+* Need to somehow make it possible for users to have multiple taggings on notebooks and notes
+
