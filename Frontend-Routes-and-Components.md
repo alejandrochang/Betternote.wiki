@@ -7,6 +7,13 @@
   * Footer
 
 **Splash Pg/User Authentication Organization**
+* /
+  * Splash (home page before home page)
+* /login
+  * Sessionform
+* /signup
+  * Sessionform
+
   */
     *Splash (home page before home page)
   */login
