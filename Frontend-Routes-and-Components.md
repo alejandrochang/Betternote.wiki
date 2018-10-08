@@ -14,13 +14,6 @@
 * /signup
   * Sessionform
 
-  */
-    *Splash (home page before home page)
-  */login
-    *Sessionform
-  */signup
-    *Sessionform
-
 **Notes Organization (component)**
   */notes - A list of all Notes in order (chronological/sorted)
     * /new - Creating a new Note
