@@ -1,6 +1,6 @@
 Betternote, is an Evernote clone. It is a web application that allows users to create notes and organize them by notebooks. Additionally, it allows users to further structure their notes through the tag feature. The notebook allows the user to organize collections of notes, while the tag feature allows users to add specific keywords(tags) to notes. This allows for a simple organization structure/filter on the notebooks and notes based on categories of the users choosing/liking. 
 
-**1. Hosting on Heroku (10/09/2018)**
+## **1. Hosting on Heroku (10/09/2018)**
 
 2. Account creation, logging in(user), guest/demo (10/10/2018 - 10/12/2018)
 * New users can sign up
