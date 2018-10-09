@@ -2,7 +2,7 @@ Betternote, is an Evernote clone. It is a web application that allows users to c
 
 ### **1. Hosting on Heroku (10/09/2018)**
 
-2. Account creation, logging in(user), guest/demo (10/10/2018 - 10/12/2018)
+### **2. Account creation, logging in(user), guest/demo (10/10/2018 - 10/12/2018)**
 * New users can sign up
 * Existing users can log in and log out (user auth)
 * Users can use a demo log in to check out site
@@ -10,7 +10,7 @@ Betternote, is an Evernote clone. It is a web application that allows users to c
 * Smooth bug-free navigation
 * Adequate Styling
 
-3. Hosting on Heroku (10/13/2018 - 10/14/2018)
+### **3. Hosting on Heroku (10/13/2018 - 10/14/2018)**
 * Logged in users can create Notes
 * Logged in users can edit Notes
 * Logged in users can delete Notes
@@ -21,7 +21,7 @@ Betternote, is an Evernote clone. It is a web application that allows users to c
 * Adequate Styling
 * Seed data for demo
 
-4. Notebooks (10/15/2018 - 10/16/2018)
+### **4. Notebooks (10/15/2018 - 10/16/2018)**
 * Logged in users can create Notebooks
 * Logged in users can delete Notebooks (no editing)
 * Notebooks can have many Notes
@@ -29,20 +29,20 @@ Betternote, is an Evernote clone. It is a web application that allows users to c
 * Adequate Styling
 * Seed data for demo
 
-5. Tags/Taggings (10/16/2018 - 10/17/2018)
+### **5. Tags/Taggings (10/16/2018 - 10/17/2018)**
 * Users can create tags for the Notes (if logged in)
 * Notes can be accessed by their tags
 * Smooth bug-free navigation
 * Adequate Styling
 * Seed data for demo
 
-6. Text Editing (10/18/2018)
+### **6. Text Editing (10/18/2018)**
 * Users can edit text styles, fonts etc.
 * Smooth bug-free navigation
 * Adequate Styling
 * Seed data for demo
 
-7. README creation (10/19/2018)
+### **7. README creation (10/19/2018)**
 
 
 ### Required Features: 
