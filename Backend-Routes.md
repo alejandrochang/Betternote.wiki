@@ -1,7 +1,7 @@
 ## **HTML**
 * GET / StaticPagesController #root
 
-_# API Endpoints_
+## API Endpoints
 
 ## **users**
 * GET /api/users - User Sign Up form 
