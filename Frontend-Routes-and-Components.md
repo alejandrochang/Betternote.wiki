@@ -1,10 +1,18 @@
 **Main Component**
 
-* Root
-  * App
-  * NavigationBar
-  * Main Components
-  * Footer
+* `Root`
+  * `App`
+  * `NavigationBar`
+  * `Main Components`
+  * `Footer`
+
+* `Splash Page/User Authentication`
+  * `/`
+    * `Splash (home page, before home page)`
+  * `/login`
+    * `Sessionform`
+  * `/signup`
+    * `Sessionform`
 
 **Splash Pg/User Authentication Organization**
 * /
