@@ -1,7 +1,6 @@
 Welcome to the Betternote wiki!
 
-#### Click Link Below!
-[Betternote Clone](https://www.heroku.com)
+[Betternote Live!](https://www.heroku.com)
 
 
 ### Fullstack Project Setup
