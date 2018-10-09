@@ -66,8 +66,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id  `            | integer   | not null, primary key
-`note_id   `      | string    | not null, indexed, foreign_key
-`tag_id   `       | string    | not null, indexed, foreign_key
+`note_id   `      | integer   | not null, indexed, foreign_key
+`tag_id   `       | integer   | not null, indexed, foreign_key
 `created_at   `   | datetime  | not null
 `updated_at   `   | datetime  | not null
 
