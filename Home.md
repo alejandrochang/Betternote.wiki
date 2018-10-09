@@ -1,6 +1,6 @@
 Welcome to the Betternote wiki!
 
-######Click Link Below!
+####Click Link Below!
 [Betternote Clone](https://www.heroku.com)
 
 
