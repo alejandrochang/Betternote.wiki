@@ -30,6 +30,5 @@ _# API Endpoints_
 * GET /api/tags - Returns all of the tags belonging to a specific user
 * POST /api/tags - Creates a new tag (create)
 * GET /api/tags/:id - Returns a specific (unique) tag
-* GET /api/tags/:id/notes - Returns all notes associated with a specific tag
 * PATCH /api/tags/:id - Edits a tag
 * DELETE /api/tags/:id - Removes a tag (destroy)
