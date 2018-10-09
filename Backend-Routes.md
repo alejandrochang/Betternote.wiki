@@ -3,7 +3,7 @@
 
 ## API Endpoints
 
-`**users**`
+`users`
 * GET /api/users - User Sign Up form 
 * POST /api/users - Signs up a new user (create user)
 
