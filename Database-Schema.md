@@ -42,7 +42,6 @@ column name     | data type | details
 `notebook_id `    | integer   | not null, indexed, foreign_key
 `created_by   `   | author_id | not null
 `updated_at   `   | datetime  | not null
-`tag_id   `       | integer   | not null, indexed, unique
 
 1. index on user_id
 2. index on notebook_id
