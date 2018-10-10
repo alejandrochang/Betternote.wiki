@@ -4,7 +4,6 @@
   * `App`
   * `NavigationBar`
   * `Main Components`
-  * `Footer`
 
 * `Splash Page/User Authentication`
   * `/`
