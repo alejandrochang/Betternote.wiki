@@ -15,9 +15,7 @@
 
 **`notes`**
 * GET /api/notes - Returns all notes for a particular user
-* POST /api/notes - Creates a new note
 * PATCH /api/notes/:id - Allows a user to edit a note
-* GET /api/notes/:id - Returns a specific (unique) note
 * DELETE /api/notes/:id - Removes a note (destroy)
 * POST /api/notes/:note_id/tags - Creates a new tag (create)
 
@@ -28,6 +26,8 @@
 * GET /api/notebooks/:id - Returns a specific (unique) notebook
 * GET /api/notebooks/:id/notes - Returns all notes of a specific Notebook
 * DELETE /api/notebooks/:id - Removes a Notebook (destroy)
+* POST /api/notebooks/notebook_id/notes - Creates a new note
+
 
 
 **`tags`**
