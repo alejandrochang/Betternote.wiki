@@ -1,6 +1,6 @@
 Welcome to the Betternote wiki!
 
-[Betternote Live](https://www.heroku.com)
+[Betternote Live](https://betternote-evernote.herokuapp.com/)
 
 
 #### Wiki Pages
