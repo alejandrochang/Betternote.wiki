@@ -10,7 +10,7 @@ Betternote, is an Evernote clone. It is a web application that allows users to c
 * Smooth bug-free navigation
 * Adequate Styling
 
-### **3. Hosting on Heroku (10/13/2018 - 10/14/2018)**
+### **3. Notes (10/13/2018 - 10/14/2018)**
 * Logged in users can create Notes
 * Logged in users can edit Notes
 * Logged in users can delete Notes
